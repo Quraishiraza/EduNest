@@ -1,0 +1,19 @@
+{
+  "name": "mern-app",
+  "private": true,
+  "scripts": {
+    "server": "npm run dev --prefix backend",
+    "client": "npm start --prefix frontend",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/material": "^5.18.0",
+    "axios": "^1.13.2",
+    "react-hot-toast": "^2.6.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
